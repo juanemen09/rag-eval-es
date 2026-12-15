@@ -1,0 +1,22 @@
+{
+  "fusion": {
+    "weights": [
+      1.8,
+      0.19999999999999996
+    ],
+    "dev_mrr@10": 0.77
+  },
+  "reranker": {
+    "weights": {
+      "coverage": 0.2,
+      "header": 0.3,
+      "dense": 0.5,
+      "bm25": 0.0
+    },
+    "dev_mrr@10": 0.852
+  },
+  "abstention": {
+    "abstain_below": 0.05,
+    "dev_decision_accuracy": 0.913
+  }
+}

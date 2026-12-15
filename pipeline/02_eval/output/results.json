@@ -1,0 +1,121 @@
+{
+  "split": {
+    "dev": 23,
+    "test": 23
+  },
+  "tuned_on_dev": {
+    "fusion": {
+      "weights": [
+        1.8,
+        0.19999999999999996
+      ],
+      "dev_mrr@10": 0.77
+    },
+    "reranker": {
+      "weights": {
+        "coverage": 0.2,
+        "header": 0.3,
+        "dense": 0.5,
+        "bm25": 0.0
+      },
+      "dev_mrr@10": 0.852
+    },
+    "abstention": {
+      "abstain_below": 0.05,
+      "dev_decision_accuracy": 0.913
+    }
+  },
+  "retrieval_test": [
+    {
+      "config": "dense/fixed",
+      "hit@1": 0.3,
+      "hit@5": 0.45,
+      "recall@5": 0.5,
+      "mrr@10": 0.382,
+      "ndcg@10": 0.416,
+      "n": 20,
+      "p50_ms": 0.44
+    },
+    {
+      "config": "bm25/fixed",
+      "hit@1": 0.7,
+      "hit@5": 0.95,
+      "recall@5": 0.95,
+      "mrr@10": 0.81,
+      "ndcg@10": 0.848,
+      "n": 20,
+      "p50_ms": 0.73
+    },
+    {
+      "config": "hybrid/fixed",
+      "hit@1": 0.65,
+      "hit@5": 0.85,
+      "recall@5": 0.95,
+      "mrr@10": 0.739,
+      "ndcg@10": 0.801,
+      "n": 20,
+      "p50_ms": 1.26
+    },
+    {
+      "config": "dense/heading",
+      "hit@1": 0.35,
+      "hit@5": 0.5,
+      "recall@5": 0.5,
+      "mrr@10": 0.407,
+      "ndcg@10": 0.441,
+      "n": 20,
+      "p50_ms": 0.44
+    },
+    {
+      "config": "bm25/heading",
+      "hit@1": 0.65,
+      "hit@5": 0.9,
+      "recall@5": 0.95,
+      "mrr@10": 0.79,
+      "ndcg@10": 0.844,
+      "n": 20,
+      "p50_ms": 0.67
+    },
+    {
+      "config": "hybrid/heading",
+      "hit@1": 0.55,
+      "hit@5": 0.9,
+      "recall@5": 0.95,
+      "mrr@10": 0.695,
+      "ndcg@10": 0.78,
+      "n": 20,
+      "p50_ms": 1.4
+    },
+    {
+      "config": "hybrid+rerank/heading",
+      "hit@1": 0.65,
+      "hit@5": 0.9,
+      "recall@5": 0.9,
+      "mrr@10": 0.755,
+      "ndcg@10": 0.812,
+      "n": 20,
+      "p50_ms": 2.53
+    }
+  ],
+  "end_to_end_test": {
+    "config": {
+      "chunking": "heading",
+      "retriever": "hybrid+rerank",
+      "k": 5,
+      "candidates": 30,
+      "context": 3,
+      "abstain_below": 0.05,
+      "generator": "extractive"
+    },
+    "n": 23,
+    "answer_or_abstain_accuracy": 0.87,
+    "answered_with_expected_term": 0.55,
+    "grounded_sentence_ratio": 0.988,
+    "p50_ms": 5.34,
+    "p95_ms": 8.34
+  },
+  "chunks": {
+    "fixed": 1032,
+    "heading": 1230
+  }
+}

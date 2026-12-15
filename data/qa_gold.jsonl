@@ -1,0 +1,46 @@
+{"id": "q01", "question": "¿Qué paquete tengo que instalar para poder recibir datos de formularios?", "gold": ["tutorial/request-forms.md", "tutorial/request-files.md", "tutorial/request-forms-and-files.md", "tutorial/request-form-models.md"], "expect": "python-multipart"}
+{"id": "q02", "question": "¿Cómo permito que un frontend en otro dominio llame a mi API desde el navegador?", "gold": ["tutorial/cors.md"], "expect": "CORSMiddleware"}
+{"id": "q03", "question": "¿Cómo ejecuto una tarea después de devolver la respuesta, por ejemplo enviar un correo?", "gold": ["tutorial/background-tasks.md"], "expect": "BackgroundTasks"}
+{"id": "q04", "question": "¿Con qué herramienta pruebo mis endpoints sin levantar un servidor real?", "gold": ["tutorial/testing.md"], "expect": "TestClient"}
+{"id": "q05", "question": "¿Cómo reemplazo una dependencia por una versión falsa durante los tests?", "gold": ["advanced/testing-dependencies.md"], "expect": "dependency_overrides"}
+{"id": "q06", "question": "¿Cómo leo la configuración de la app desde variables de entorno con validación?", "gold": ["advanced/settings.md"], "expect": "BaseSettings"}
+{"id": "q07", "question": "¿Qué librería se recomienda para generar y verificar tokens JWT?", "gold": ["tutorial/security/oauth2-jwt.md"], "expect": "PyJWT"}
+{"id": "q08", "question": "¿Cómo guardo las contraseñas de los usuarios de forma segura con hash?", "gold": ["tutorial/security/oauth2-jwt.md"], "expect": "pwdlib"}
+{"id": "q09", "question": "¿Cómo sirvo imágenes y archivos CSS desde un directorio?", "gold": ["tutorial/static-files.md"], "expect": "StaticFiles"}
+{"id": "q10", "question": "¿Cómo comprimo las respuestas grandes para ahorrar ancho de banda?", "gold": ["advanced/middleware.md"], "expect": "GZipMiddleware"}
+{"id": "q11", "question": "Mi app corre detrás de Nginx bajo un prefijo de ruta como /api/v1, ¿qué tengo que configurar?", "gold": ["advanced/behind-a-proxy.md"], "expect": "root_path"}
+{"id": "q12", "question": "¿Cómo cargo un modelo de machine learning una sola vez al arrancar la aplicación y lo libero al apagarla?", "gold": ["advanced/events.md"], "expect": "lifespan"}
+{"id": "q13", "question": "¿Cómo corro varios procesos de Uvicorn para aprovechar todos los núcleos de la CPU?", "gold": ["deployment/server-workers.md"], "expect": "workers"}
+{"id": "q14", "question": "¿Cómo devuelvo un error 404 cuando un item no existe?", "gold": ["tutorial/handling-errors.md"], "expect": "HTTPException"}
+{"id": "q15", "question": "¿Cómo mantengo una conexión bidireccional en tiempo real con el cliente?", "gold": ["advanced/websockets.md"], "expect": "WebSocket"}
+{"id": "q16", "question": "¿Cómo se obtienen y renuevan certificados gratuitos para HTTPS?", "gold": ["deployment/https.md"], "expect": "Let's Encrypt"}
+{"id": "q17", "question": "¿Cómo cambio la URL donde aparece la documentación interactiva o la desactivo?", "gold": ["tutorial/metadata.md"], "expect": "docs_url"}
+{"id": "q18", "question": "¿Cómo agrego descripciones a los grupos de endpoints en la documentación?", "gold": ["tutorial/metadata.md"], "expect": "openapi_tags"}
+{"id": "q19", "question": "¿Qué librería usa el tutorial para trabajar con bases de datos SQL?", "gold": ["tutorial/sql-databases.md"], "expect": "SQLModel"}
+{"id": "q20", "question": "¿Puedo montar una aplicación Flask existente dentro de FastAPI?", "gold": ["advanced/wsgi.md"], "expect": "WSGIMiddleware"}
+{"id": "q21", "question": "¿Cómo envío eventos del servidor al navegador de forma continua sin WebSockets?", "gold": ["tutorial/server-sent-events.md"], "expect": "Server-Sent Events"}
+{"id": "q22", "question": "¿Cómo transmito una lista larga de objetos JSON uno por línea?", "gold": ["tutorial/stream-json-lines.md"], "expect": "JSON Lines"}
+{"id": "q23", "question": "¿Cómo limito el tamaño máximo del cuerpo que acepta un endpoint?", "gold": ["advanced/request-body-limits.md"], "expect": "body"}
+{"id": "q24", "question": "¿Cómo instrumento mi API para tener trazas y métricas distribuidas?", "gold": ["advanced/opentelemetry.md"], "expect": "OpenTelemetry"}
+{"id": "q25", "question": "¿Por qué los guiones bajos en los nombres de headers se convierten en guiones?", "gold": ["tutorial/header-params.md", "tutorial/header-param-models.md"], "expect": "convert_underscores"}
+{"id": "q26", "question": "¿Cómo restrinjo un parámetro de ruta a un conjunto fijo de valores válidos?", "gold": ["tutorial/path-params.md"], "expect": "Enum"}
+{"id": "q27", "question": "¿Cómo recibo un archivo subido por el usuario sin cargarlo entero en memoria?", "gold": ["tutorial/request-files.md"], "expect": "UploadFile"}
+{"id": "q28", "question": "¿Cómo divido una aplicación grande en varios archivos con routers?", "gold": ["tutorial/bigger-applications.md"], "expect": "APIRouter"}
+{"id": "q29", "question": "¿Cómo ejecuto código de limpieza, como cerrar una sesión de base de datos, después de usar una dependencia?", "gold": ["tutorial/dependencies/dependencies-with-yield.md"], "expect": "yield"}
+{"id": "q30", "question": "¿Cuándo conviene definir un endpoint con async def y cuándo con def normal?", "gold": ["async.md"], "expect": "async def"}
+{"id": "q31", "question": "¿Cómo construyo la imagen de contenedor para desplegar mi API?", "gold": ["deployment/docker.md"], "expect": "Dockerfile"}
+{"id": "q32", "question": "¿Cómo genero un cliente TypeScript automáticamente a partir del esquema OpenAPI?", "gold": ["advanced/generate-clients.md"], "expect": "OpenAPI"}
+{"id": "q33", "question": "¿Cómo filtro los datos que devuelvo para no exponer la contraseña del usuario?", "gold": ["tutorial/response-model.md", "tutorial/extra-models.md"], "expect": "response_model"}
+{"id": "q34", "question": "¿Cómo valido que un parámetro de búsqueda tenga como máximo 50 caracteres?", "gold": ["tutorial/query-params-str-validations.md"], "expect": "max_length"}
+{"id": "q35", "question": "¿Cómo establezco que un número de ruta sea mayor o igual que 1?", "gold": ["tutorial/path-params-numeric-validations.md"], "expect": "ge"}
+{"id": "q36", "question": "¿Cómo pido permisos granulares, como leer items o escribir usuarios, en OAuth2?", "gold": ["advanced/security/oauth2-scopes.md"], "expect": "scopes"}
+{"id": "q37", "question": "¿Cómo pido usuario y contraseña con la autenticación básica del navegador?", "gold": ["advanced/security/http-basic-auth.md"], "expect": "HTTPBasic"}
+{"id": "q38", "question": "¿Cómo actualizo parcialmente un recurso enviando solo los campos que cambiaron?", "gold": ["tutorial/body-updates.md"], "expect": "exclude_unset"}
+{"id": "q39", "question": "¿Cómo convierto un modelo de Pydantic a algo compatible con JSON para guardarlo en una base de datos?", "gold": ["tutorial/encoder.md"], "expect": "jsonable_encoder"}
+{"id": "q40", "question": "¿Cómo renderizo páginas HTML con Jinja2?", "gold": ["advanced/templates.md"], "expect": "Jinja2Templates"}
+{"id": "u01", "question": "¿Cómo integro FastAPI con Apache Kafka para consumir mensajes?", "gold": [], "expect": null}
+{"id": "u02", "question": "¿Cómo limito la cantidad de requests por dirección IP (rate limiting)?", "gold": [], "expect": null}
+{"id": "u03", "question": "¿Cómo cobro pagos con Stripe desde mi API?", "gold": [], "expect": null}
+{"id": "u04", "question": "¿Cómo envío los errores de producción a Sentry?", "gold": [], "expect": null}
+{"id": "u05", "question": "¿Cómo entreno una regresión logística con scikit-learn?", "gold": [], "expect": null}
+{"id": "u06", "question": "¿Cuánto cuesta al mes el plan de FastAPI Cloud?", "gold": [], "expect": null}
